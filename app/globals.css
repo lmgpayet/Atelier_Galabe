@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ecru text-roche antialiased;
+  }
+
+  ::selection {
+    @apply bg-terracotta/20 text-roche;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .container-galabe {
+    @apply mx-auto w-full max-w-8xl px-6 sm:px-10 lg:px-16;
+  }
+
+  .kicker {
+    @apply text-xs uppercase tracking-[0.3em] text-roche/60;
+  }
+
+  .form-input {
+    @apply w-full rounded-xl border border-roche/15 bg-white/60 px-4 py-3 text-sm text-roche placeholder:text-roche/40 outline-none transition-colors duration-300 focus:border-terracotta;
+  }
+}
+
+.grain-overlay {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/></svg>");
+  mix-blend-mode: overlay;
+}
